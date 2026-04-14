@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barbearia Japa </title>
+    <link
+      rel="shortcut icon"
+      href="imagens/iconvjr.png"
+      type="image/x-icon"
+    />
+
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="container header-flex">
+            <div class="logo">
+                <img src="imagens/logobarbeariavjr.png" alt="logo Jharald Imports">
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#servicos">Serviços</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+            <button class="btn-outline" onclick="contatoWhats()">AGENDAR UM HORÁRIO</button>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-overlay">
+            <div class="container hero-text reveal">
+                <p class="since">Economia</p>
+                <h1>Qualidade e <br> <span>estilo único</span></h1>
+                <p>Aqui é o lugar certo para cuidar do seu visual com quem entende do assunto.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="acomodacoes" class="accommodations">
+    <div class="container accommodations-flex reveal">
+        <div class="accommodations-text">
+            <h2>Cuidar do seu visual...</h2>
+            <p>é mais do que um serviço. É padrão.</p>
+            
+            <p>Oferecemos cortes modernos, barba alinhada e atendimento de alto nível para quem busca estilo, qualidade e confiança.</p>
+            
+            <p>Trabalhamos com técnicas atualizadas e atenção aos detalhes para garantir sempre o melhor resultado.</p>
+            
+        
+        </div>
+
+        <div class="accommodations-slider">
+            <div class="slider-container" id="slider">
+                <img src="imagens/corte1.png" alt="Imagem 1" class="slide active">
+                <img src="imagens/corte2.png" alt="Imagem 2" class="slide">
+                <img src="imagens/corte3.png" alt="Imagem 3" class="slide">
+                <img src="imagens/corte4.png" alt="Imagem 4" class="slide">
+            </div>
+            <button class="prev" onclick="changeSlide(-1)">&#10094;</button>
+            <button class="next" onclick="changeSlide(1)">&#10095;</button>
+        </div>
+    </div>
+</section>
+
+    <section id="servicos" class="specialties container">
+        <div class="section-title reveal">
+            <h2>Exclusividades.</h2>
+            <div class="red-line"></div>
+        </div>
+
+        <div class="services-grid">
+            <article class="service-card reveal">
+                <div class="card-img">
+                    <img src="imagens/vjr banner.png" alt="Iphone">
+                    <div class="accent-bar"></div>
+                </div>
+                <h3>Cabelo e Barba</h3>
+                <p>Do clássico ao moderno, a gente entende de estilo masculino.</p>
+            </article>
+
+            <article class="service-card reveal">
+                <div class="card-img">
+                    <img src="imagens/praticidade.png" alt="apple watch">
+                    <div class="accent-bar"></div>
+                </div>
+                <h3>Praticidade</h3>
+                <p>Na correria da rotina, vamos atender na sua residência.</p>
+            </article>
+
+            <article class="service-card reveal">
+                <div class="card-img">
+                    <img src="imagens/agil.png" alt="Fones">
+                    <div class="accent-bar"></div>
+                </div>
+                <h3>Atendimento ágil</h3>
+                <p>Profissional que domina o corte.</p>
+            </article>
+
+            
+        </div>
+
+        <div class="center-btn reveal">
+            <button class="btn-filled" onclick="contatoWhats()">Clique e agende</button>
+        </div>
+    </section>
+
+    <section id="sobre" class="about container reveal">
+    <div class="about-flex">
+        <div class="about-text">
+            <h2>Vinicius Júnior</h2>
+            <p>Eu comecei do zero, com uma tesoura na mão e muita vontade de fazer diferente. Atrás da cadeira, aprendi que cortar cabelo é só o começo, o verdadeiro valor está na forma como o cliente se sente ao sair.</p>
+            <p>Mais do que uma barbearia, sou especialista no que faço. Aqui, acredito que cuidar do visual vai além de um simples corte. Por isso, uno qualidade, estilo e confiança para entregar a você um atendimento de alto padrão e um resultado que faz a diferença.</p>
+            <p>Trabalho com técnicas modernas, atenção aos detalhes! Aqui, você não só corta o cabelo. Você eleva seu padrão, sua presença e sua autoestima.</p>
+        </div>
+        <div class="about-img">
+            <img src="imagens/viniciusjr.png" alt="Nossa Fachada" class="rounded-fachada">
+        </div>
+    </div>
+
+</section>
+
+
+
+    <footer id="contato" class="main-footer">
+    <div class="container footer-grid">
+        <div class="footer-links">
+            <a href="#home">Home</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#servicos">Serviços</a>
+            <a href="#contato">Contato</a>
+        </div>
+
+        <div class="footer-contact">
+            <h3>CONTATO</h3>
+            <p>📞 (67) 99607-5894</p>
+
+            <br>
+            <h3>HORÁRIO</h3>
+            <p>Segunda a sexta: 13h às 20h</p>
+            <p>Sábado: 07h às 20h</p>
+            <p>Domingo: 07h às 20h</p>
+            <br>
+            
+        </div>
+
+        <div class="footer-cta">
+            <button class="btn-filled" onclick="contatoWhats()">Agendar no WhatsApp</button>
+            <div class="social-icons">
+    
+    </a> <a href="https://www.instagram.com/viinijr6" target="_blank" title="Instagram" class="icon-img-link">
+        <img src="imagens/instagram.png" alt="Instagram" class="social-icon-img">
+    </a> <a href="javascript:void(0)" onclick="contatoWhats()" title="WhatsApp" class="icon-img-link">
+        <img src="imagens/whatsapp.png" alt="WhatsApp" class="social-icon-img">
+    </a> </div>
+            
+           
+</footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
